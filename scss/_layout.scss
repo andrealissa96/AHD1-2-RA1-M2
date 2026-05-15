@@ -2,15 +2,18 @@ body{
     font-family: $fuente;
     margin: 0;
     padding: 0;
-    background-color: $color-secundario;
+    background-color: $color-claro;
     height: 100vh;
     box-sizing: border-box;
+
+   
+
 
 }
 
 .header{
     @include flex-center;
-    background-color: $color-fondo;
+    background-color: $color-obscuro;
     color: $color-blanco;
     padding: 15px;
 }
@@ -18,30 +21,36 @@ body{
 .hero{
     @include flex-center;
     height: 200px;
-    background-color: $color-primario;
+    background-color: $color-beige;
     color: $color-blanco;
     font-size: 26px;
+    font-style: italic;
 }
 
 .contenedor{
     padding: 20px;
+     h2{
+       @include flex-center;
+       color: $color-corinto 
+    }
+
 
 }
 
-.grid-planes{
+.grid-menu{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: 50px;
 
     @include responsive(768px){
         grid-template-columns: 1fr;
     }
 }
 
-.grid-entrenadores{
+.grid-contacto{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
+    gap: 30px;
 
     @include responsive(768px){
         grid-template-columns: 1fr;
@@ -50,12 +59,23 @@ body{
 
 .card{
     background-color: $color-blanco;
-    padding:20px;
+    padding:30px;
     border-radius: 15px;
     text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.788);
+
+
+     img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+}
 
     h3{
-        color: $color-terciario;
+        color: $color-corinto;
 
     }
 
@@ -64,9 +84,16 @@ body{
     }
 }
 
+img{
+    width: 100%;
+    display: block;
+    border-radius: 15px;
+    padding-bottom: 10px;
+}
+
 .footer{
     @include flex-center();
-    background-color: $color-fondo;
+    background-color: $color-obscuro;
     color: $color-blanco;
     padding: 10px;
 }

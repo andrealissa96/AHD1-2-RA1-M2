@@ -2,7 +2,7 @@ body {
   font-family: Arial;
   margin: 0;
   padding: 0;
-  background-color: #ACBAC7;
+  background-color: #FFE6A7;
   height: 100vh;
   box-sizing: border-box;
 }
@@ -11,8 +11,8 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #8C97A6;
-  color: #F4F3EE;
+  background-color: #99582A;
+  color: white;
   padding: 15px;
 }
 
@@ -21,49 +21,65 @@ body {
   justify-content: center;
   align-items: center;
   height: 200px;
-  background-color: #AF7789;
-  color: #F4F3EE;
+  background-color: #BB9457;
+  color: white;
   font-size: 26px;
+  font-style: italic;
 }
 
 .contenedor {
   padding: 20px;
 }
+.contenedor h2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #6F1D1B;
+}
 
-.grid-planes {
+.grid-menu {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 50px;
 }
 @media (max-width: 768px) {
-  .grid-planes {
+  .grid-menu {
     grid-template-columns: 1fr;
   }
 }
 
-.grid-entrenadores {
+.grid-contacto {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
+  gap: 30px;
 }
 @media (max-width: 768px) {
-  .grid-entrenadores {
+  .grid-contacto {
     grid-template-columns: 1fr;
   }
 }
 
 .card {
-  background-color: #F4F3EE;
-  padding: 20px;
+  background-color: white;
+  padding: 30px;
   border-radius: 15px;
   text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.788);
+}
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+  padding-bottom: 10px;
 }
 .card h3 {
-  color: #A39972;
+  color: #6F1D1B;
 }
 .card button {
-  background-color: #AF7789;
-  color: #F4F3EE;
+  background-color: #6F1D1B;
+  color: white;
   border: none;
   padding: 10px;
   cursor: pointer;
@@ -71,15 +87,22 @@ body {
   font-weight: bold;
 }
 .card button:hover {
-  background-color: #A39972;
+  background-color: #BB9457;
+}
+
+img {
+  width: 100%;
+  display: block;
+  border-radius: 15px;
+  padding-bottom: 10px;
 }
 
 .footer {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: #8C97A6;
-  color: #F4F3EE;
+  background-color: #99582A;
+  color: white;
   padding: 10px;
 }
 

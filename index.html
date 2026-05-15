@@ -4,66 +4,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AHD1-1</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <title>AHD1-2</title>
+   <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
     <header class="header">
-        <h1>Gimnasio Fit</h1>
+        <h1>Cafetería Mi Cafecito con Pan</h1>
 
 
     </header>
 
     <section class="hero">
 
-        <h2>Transforma tu cuerpo</h2>
+        <h2>"El placer de tomar un cafecito con pan y muchos sabores más..."</h2>
 
 
     </section>
 
     <main class="contenedor">
-        <h2>Planes</h2>
+        <h2>Nuestro Menú</h2>
 
-        <section class="grid-planes">
+        <section class="grid-menu">
+
+            
+             <div class="card">
+                <h3>Desayunos y Cenas</h3>
+                <p>Ricos desayunos y cenas para comenzar o finalizar el día con productos frescos y de buena calidad</p>
+                <img src="https://images.pexels.com/photos/32655066/pexels-photo-32655066.jpeg" alt="">
+                <button onclick="menu('DESAYUNOS Y CENAS')">Conoce más</button>
+
+            </div>
+
 
             <div class="card">
-                <h3>Básico</h3>
-                <p>Acceso general al gimnasio</p>
-                <button onclick="inscribirse('BASICO')">Inscribirse</button>
+                <h3>Almuerzos</h3>
+                <p>Cada plato de nuestra variedad de almuerzos te dejará impresionado</p>
+                <img src="https://images.pexels.com/photos/29269202/pexels-photo-29269202.jpeg" alt="">
+                <button onclick="menu('ALMUERZOS')">Conoce más</button>
 
             </div>
 
             <div class="card">
-                <h3>Premium</h3>
-                <p>Clases grupales</p>
-                 <button onclick="inscribirse('PREMIUM')">Inscribirse</button>
+                <h3>Antojitos</h3>
+                <p>¿Se te antoja algo para refaccionar? Antojitos típicos hechos con el verdadero sazón chapín</p>
+                <img src="https://images.pexels.com/photos/32335667/pexels-photo-32335667.jpeg" alt="">
+                <button onclick="menu('ANTOJITOS')">Conoce más</button>
+
+            </div>
+
+
+            <div class="card">
+                <h3>Postres</h3>
+                <p>Postres de la mejor calidad que endulzarán tu día</p>
+                <img src="https://images.pexels.com/photos/3740193/pexels-photo-3740193.jpeg" alt="">
+                  <button onclick="menu('POSTRES')">Conoce más</button>
 
             </div>
 
             <div class="card">
-                <h3>PRO</h3>
-                <p>Entrenador Personal</p>
-                 <button onclick="inscribirse('PRO')">Inscribirse</button>
+                <h3>Bebidas Calientes</h3>
+                <p>Bebidas calientes hechas por expertos</p>
+                <img src="https://images.pexels.com/photos/34269419/pexels-photo-34269419.jpeg" alt="">
+                <button onclick="menu('BEBIDAS CALIENTES')">Conoce más</button>
+
+            </div>
+
+            <div class="card">
+                <h3>Bebidas Frías</h3>
+                <p>Bebidas frías que explotarán tu paladar</p>
+                <img src="https://images.pexels.com/photos/15523621/pexels-photo-15523621.jpeg" alt="">
+                <button onclick="menu('BEBIDAS FRÍAS')">Conoce más</button>
 
             </div>
 
 
         </section>
 
-        <h2>Entrenadores</h2>
+        <h2>Contáctanos</h2>
 
-        <section class="grid-entrenadores">
+        <section class="grid-contacto">
             <div class="card">
-                <h3>Leonel Ovalle</h3>
-                <p>Entrenador de fuerza</p>
-                <button onclick="entrenador('LEONEL OVALLE')">Selecciona a tu entrenador</button>
+                <h3>Nuestras Sucursales</h3>
+                <button onclick="sucursales('Zona 1, Centro Comercial Miraflores, Zona 10 y Carretera a El Salvador')">Ver Aqui</button>
             </div>
 
             <div class="card">
-                <h3>Alexis Cardona</h3>
-                <p>Entrenador de crossfit</p>
-                 <button onclick="entrenador('ALEXIS CARDONA')">Selecciona a tu entrenador</button>
+                <h3>Nuestras Redes Sociales</h3>
+                 <button onclick="redes('INSTAGRAM, FACEBOOK, TIKTOK')">Síguenos</button>
             </div>
 
             
@@ -71,7 +99,7 @@
     </main>
 
     <footer class="footer">
-        <p>2026 Gimnasio Fit</p>
+        <p>2026 Cafetería Mi Cafecito con Pan</p>
     </footer>
 
     <script src="js/app.js"></script>
