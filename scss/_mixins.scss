@@ -6,7 +6,7 @@
 
 @mixin boton{
     background-color: $color-primario;
-    color: $color-beige;
+    color: $color-blanco;
     border: none;
     padding: 10px;
     cursor: pointer;
@@ -14,7 +14,7 @@
     font-weight: bold;
 
     &:hover{
-        background-color: $color-beige;
+        background-color: $color-terciario;
 
     }
 }
@@ -24,3 +24,4 @@
         @content;
     }
 }
+

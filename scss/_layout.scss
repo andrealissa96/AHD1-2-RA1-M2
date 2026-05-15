@@ -1,50 +1,62 @@
 body{
     font-family: $fuente;
     margin: 0;
+    padding: 0;
+    background-color: $color-secundario;
+    height: 100vh;
+    box-sizing: border-box;
+
+}
+
+.header{
+    @include flex-center;
+    background-color: $color-fondo;
+    color: $color-blanco;
+    padding: 15px;
+}
+
+.hero{
+    @include flex-center;
+    height: 200px;
     background-color: $color-primario;
-}
-
-.header {
-    @include flex-center;
-    background-color: $color-terciario;
-    color: $color-beige;
-    padding: 20px;
-}
-
-.footer{
-    @include flex-center;
-    background-color: $color-terciario;
-    color: $color-beige;
-    padding: 8px;
+    color: $color-blanco;
+    font-size: 26px;
 }
 
 .contenedor{
     padding: 20px;
+
 }
 
-.grid-eventos{
-    display:grid;
-    grid-template-columns: repeat(4, 1fr);
+.grid-planes{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 
-    @include responsive(1024px){
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    @include responsive (600px){
+    @include responsive(768px){
         grid-template-columns: 1fr;
     }
+}
 
+.grid-entrenadores{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+    @include responsive(768px){
+        grid-template-columns: 1fr;
+    }
 }
 
 .card{
-    background-color: $color-beige;
-    padding: 15px;
-    border-radius: 10px;
+    background-color: $color-blanco;
+    padding:20px;
+    border-radius: 15px;
     text-align: center;
 
     h3{
-        color:$color-terciario;
+        color: $color-terciario;
+
     }
 
     button{
@@ -52,3 +64,9 @@ body{
     }
 }
 
+.footer{
+    @include flex-center();
+    background-color: $color-fondo;
+    color: $color-blanco;
+    padding: 10px;
+}
